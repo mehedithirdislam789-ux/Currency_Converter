@@ -1,0 +1,396 @@
+
+/* ==========================================
+   CURRENCY CONVERTER
+   PREMIUM DARK FINTECH THEME
+   ========================================== */
+
+/* ---------- Colour System ---------- */
+
+:root {
+    --background: #071426;
+    --background-secondary: #0B1930;
+    --surface: #101F35;
+    --input-background: #142640;
+
+    --primary: #1677FF;
+    --primary-dark: #1677FF;
+    --primary-light: #142640;
+    --accent: #28C7FA;
+
+    --text-primary: #F1F5F9;
+    --text-secondary: #94A3B8;
+
+    --border: #263B56;
+
+    --success: #22C55E;
+    --danger: #EF4444;
+
+    --radius: 14px;
+    --shadow: 0 6px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* ---------- Main Application ---------- */
+
+html,
+body,
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: var(--background) !important;
+    color: var(--text-primary) !important;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+[data-testid="stHeader"] {
+    background: var(--background) !important;
+}
+
+[data-testid="stToolbar"] {
+    color: var(--text-secondary);
+}
+
+.block-container {
+    max-width: 1100px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* ---------- Typography ---------- */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--text-primary) !important;
+    letter-spacing: -0.4px;
+}
+
+p,
+label,
+[data-testid="stWidgetLabel"] {
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+[data-testid="stMarkdownContainer"] {
+    color: var(--text-primary);
+}
+
+[data-testid="stMarkdownContainer"] p {
+    color: var(--text-primary);
+}
+
+h3 {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* ---------- Application Header ---------- */
+
+.app-header {
+    margin-bottom: 0.5rem;
+}
+
+.app-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--text-primary) !important;
+    margin-bottom: 0.4rem;
+    letter-spacing: -1px;
+}
+
+.app-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary) !important;
+    margin-top: 0;
+    margin-bottom: 2rem;
+    max-width: 700px;
+}
+
+/* ---------- Cards and Containers ---------- */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--surface) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* ---------- Text and Number Inputs ---------- */
+
+.stTextInput input,
+.stNumberInput input,
+input[type="text"],
+input[type="number"] {
+    background: var(--input-background) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px;
+    min-height: 46px;
+    caret-color: var(--accent);
+}
+
+.stTextInput input::placeholder,
+.stNumberInput input::placeholder {
+    color: var(--text-secondary) !important;
+    opacity: 1;
+}
+
+.stTextInput input:focus,
+.stNumberInput input:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.18) !important;
+    outline: none;
+}
+
+/* Number input wrapper and controls */
+
+[data-testid="stNumberInput"] [data-baseweb="input"] {
+    background: var(--input-background) !important;
+    border-radius: 10px;
+}
+
+[data-testid="stNumberInput"] button {
+    background: var(--input-background) !important;
+    color: var(--text-primary) !important;
+    border-color: var(--border) !important;
+}
+
+/* ---------- Currency Dropdowns ---------- */
+
+div[data-baseweb="select"] > div {
+    background: var(--input-background) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 10px;
+    min-height: 46px;
+}
+
+div[data-baseweb="select"] span,
+div[data-baseweb="select"] input {
+    color: var(--text-primary) !important;
+}
+
+div[data-baseweb="select"] svg {
+    fill: var(--text-secondary) !important;
+}
+
+div[data-baseweb="select"] > div:hover {
+    border-color: var(--accent) !important;
+}
+
+div[data-baseweb="select"] > div:focus-within {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 2px rgba(22, 119, 255, 0.18);
+}
+
+/* Dropdown popup */
+
+div[data-baseweb="popover"],
+div[data-baseweb="popover"] > div,
+ul[role="listbox"] {
+    background: var(--surface) !important;
+    color: var(--text-primary) !important;
+}
+
+li[role="option"] {
+    background: var(--surface);
+    color: var(--text-primary) !important;
+}
+
+li[role="option"]:hover,
+li[role="option"][aria-selected="true"] {
+    background: var(--input-background) !important;
+    color: var(--accent) !important;
+}
+
+/* ---------- Buttons ---------- */
+
+.stButton > button {
+    border-radius: 10px !important;
+    font-weight: 600;
+    min-height: 44px;
+    transition:
+        background-color 0.18s ease,
+        border-color 0.18s ease,
+        color 0.18s ease;
+}
+
+/* Convert Currency */
+
+.stButton > button[kind="primary"] {
+    background: var(--primary) !important;
+    border: 1px solid var(--primary) !important;
+    color: var(--text-primary) !important;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: var(--background) !important;
+}
+
+.stButton > button[kind="primary"]:active {
+    background: var(--primary) !important;
+}
+
+.stButton > button[kind="primary"]:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* Clear, Swap and other secondary buttons */
+
+.stButton > button[kind="secondary"] {
+    background: var(--input-background) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border) !important;
+}
+
+.stButton > button[kind="secondary"]:hover {
+    background: var(--surface) !important;
+    border-color: var(--accent) !important;
+    color: var(--accent) !important;
+}
+
+.stButton > button[kind="secondary"]:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* ---------- Conversion Results ---------- */
+
+div[data-testid="stMarkdownContainer"] h2 {
+    color: var(--accent) !important;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+[data-testid="stMetric"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--accent) !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-secondary) !important;
+}
+
+/* ---------- Conversion History ---------- */
+
+div[data-testid="stDataFrame"] {
+    background: var(--surface) !important;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+div[data-testid="stDataFrame"] > div {
+    background: var(--surface);
+}
+
+[data-testid="stTable"] {
+    background: var(--surface);
+    color: var(--text-primary);
+}
+
+/* ---------- Alerts ---------- */
+
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+div[data-testid="stAlert"] p {
+    color: var(--text-primary);
+}
+
+[data-testid="stAlert"][data-baseweb="notification"] {
+    background: var(--surface);
+}
+
+/* ---------- Captions and Footer ---------- */
+
+div[data-testid="stCaptionContainer"],
+div[data-testid="stCaptionContainer"] p,
+.stCaption {
+    color: var(--text-secondary) !important;
+}
+
+small {
+    color: var(--text-secondary);
+}
+
+a {
+    color: var(--accent);
+}
+
+a:hover {
+    color: var(--primary);
+}
+
+/* ---------- Dividers ---------- */
+
+hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    opacity: 1;
+}
+
+/* ---------- Scrollbar ---------- */
+
+::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* ---------- Responsive Layout ---------- */
+
+@media (max-width: 768px) {
+
+    .block-container {
+        padding: 1rem;
+    }
+
+    .app-title {
+        font-size: 1.9rem;
+    }
+
+    .app-subtitle {
+        font-size: 0.9rem;
+    }
+
+    div[data-testid="stMarkdownContainer"] h2 {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .app-title {
+        font-size: 1.6rem;
+    }
+
+    .stButton > button {
+        min-height: 42px;
+    }
+}
